@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoramento da Rede - CatálogoTI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">CatálogoTI</a>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="catalogo.html" class="nav-link">Catálogo</a>
+                    <a href="catalogo.html" class="btn btn-primary">Ver Serviços</a>
+                </nav>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </div>
+            <nav class="nav-mobile" id="navMobile">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="catalogo.html" class="nav-link">Catálogo</a>
+                <a href="catalogo.html" class="btn btn-primary">Ver Serviços</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Back Button -->
+    <div class="back-button-container">
+        <div class="container">
+            <a href="catalogo.html" class="back-button">← Voltar ao Catálogo</a>
+        </div>
+    </div>
+
+    <!-- Service Header -->
+    <section class="service-header purple-header">
+        <div class="container">
+            <h1>Monitoramento da Rede</h1>
+            <p>Sistema completo de monitoramento em tempo real</p>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <div class="container service-content">
+        <!-- Overview -->
+        <section class="section">
+            <h2>Visão Geral</h2>
+            <p>Garantir visibilidade total da rede com diagnóstico proativo de falhas, alertas automáticos e dashboards interativos para gerenciamento eficiente.</p>
+        </section>
+
+        <!-- Functional Requirements -->
+        <section class="section">
+            <h2>Requisitos Funcionais</h2>
+            <div class="requirements-grid">
+                <div class="requirement-card">
+                    <h3>RF_01: Painel Unificado</h3>
+                    <p>Implementar dashboards (Grafana/Zabbix) para exibir status, alertas e históricos em tempo real.</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RF_02: Alertas Automáticos</h3>
+                    <p>Envio de notificações por e-mail e Telegram em caso de incidentes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Non-Functional Requirements -->
+        <section class="section">
+            <h2>Requisitos Não-Funcionais</h2>
+            <div class="requirements-grid">
+                <div class="requirement-card">
+                    <h3>RNF_01: Capacidade</h3>
+                    <p>Configurar servidores de monitoramento escaláveis e distribuídos, capazes de processar alto volume de métricas em tempo real.</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RNF_02: Disponibilidade</h3>
+                    <p>Implementar alertas automatizados via e-mail e painel central com alarmes visuais e sonoros 24/7.</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RNF_03: Continuidade</h3>
+                    <p>Utilizar instâncias redundantes e armazenamento em nuvem para garantir a continuidade da coleta de dados.</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RNF_04: Segurança da Informação</h3>
+                    <p>Aplicar controle de acesso baseado em papéis (RBAC) e logs de auditoria para rastrear atividades.</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RNF_05: Dashboard Interativo</h3>
+                    <p>Fornecer um dashboard interativo com histórico, gráficos de desempenho e indicadores de SLA.</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RNF_06: Compatibilidade</h3>
+                    <p>Adotar ferramentas com suporte a SNMP, NetFlow e APIs REST para integração com múltiplos dispositivos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technologies -->
+        <section class="section">
+            <h2>Tecnologias Utilizadas</h2>
+            <div class="technologies-grid">
+                <div class="tech-card">
+                    <h3>eBPF / XDP</h3>
+                    <p>Coleta de métricas em tempo real, inspeção de pacotes no kernel, análise de tráfego com alta precisão e baixo overhead.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>Zabbix Alert System</h3>
+                    <p>Sistema de alertas automáticos com integração a múltiplos canais de notificação.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>Telegram API</h3>
+                    <p>Integração para envio de notificações em tempo real via Telegram.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>AWS Cloud</h3>
+                    <p>Hospedagem dos dashboards com redundância geográfica e alta disponibilidade.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Roles -->
+        <section class="section">
+            <h2>Equipe Necessária</h2>
+            <div class="roles-list">
+                <div class="role-card">
+                    <h3>👔 Gestor de Monitoramento e Operações</h3>
+                    <p><strong>Responsabilidades:</strong> Supervisionar toda a operação de monitoramento (NOC), coordenar equipes técnicas e validar relatórios mensais.</p>
+                    <p><strong>Perfil:</strong> Profissional com experiência em gestão de infraestrutura, redes e monitoramento, com forte capacidade analítica e liderança técnica.</p>
+                </div>
+                <div class="role-card">
+                    <h3>👨‍💻 Analista de Monitoramento de Redes (NOC)</h3>
+                    <p><strong>Responsabilidades:</strong> Acompanhar dashboards, tratar alertas, registrar incidentes e acionar equipes responsáveis.</p>
+                    <p><strong>Perfil:</strong> Conhecimento em Zabbix/Prometheus, SNMP, leitura de logs e noções de redes.</p>
+                </div>
+                <div class="role-card">
+                    <h3>🛠️ Administrador de Sistemas Linux</h3>
+                    <p><strong>Responsabilidades:</strong> Garantir estabilidade dos servidores de monitoramento, aplicar patches e configurar redundância.</p>
+                    <p><strong>Perfil:</strong> Conhecimento avançado em Linux, serviços de rede, containers e automações.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Metrics -->
+        <section class="section">
+            <h2>Métricas Principais</h2>
+            <div class="metrics-box purple-metrics">
+                <ul>
+                    <li>📊 Disponibilidade média do sistema: ≥ 99,5%</li>
+                    <li>⏱️ Tempo médio de resposta a incidentes (MTTR): ≤ 10 minutos</li>
+                    <li>💻 Utilização de CPU e memória: < 75% contínuo</li>
+                    <li>🔄 Ocorrência de falhas reincidentes: < 5%</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section cta-section">
+            <h2>Interessado neste serviço?</h2>
+            <p>Entre em contato conosco para mais informações e uma avaliação customizada</p>
+            <button class="btn btn-purple btn-large">Solicitar Informações</button>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CatálogoTI. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Rede e Conectividade - CatálogoTI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">CatálogoTI</a>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="catalogo.html" class="nav-link">Catálogo</a>
+                    <a href="catalogo.html" class="btn btn-primary">Ver Serviços</a>
+                </nav>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </div>
+            <nav class="nav-mobile" id="navMobile">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="catalogo.html" class="nav-link">Catálogo</a>
+                <a href="catalogo.html" class="btn btn-primary">Ver Serviços</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Back Button -->
+    <div class="back-button-container">
+        <div class="container">
+            <a href="catalogo.html" class="back-button">← Voltar ao Catálogo</a>
+        </div>
+    </div>
+
+    <!-- Service Header -->
+    <section class="service-header blue-header">
+        <div class="container">
+            <h1>Gestão de Rede e Conectividade</h1>
+            <p>Plataforma unificada de controle de infraestrutura de rede</p>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <div class="container service-content">
+        <!-- Overview -->
+        <section class="section">
+            <h2>Visão Geral</h2>
+            <p>Assegurar que todos os colaboradores e sistemas da empresa mantenham conectividade estável para suportar operações críticas, com escalabilidade e segurança.</p>
+        </section>
+
+        <!-- Functional Requirements -->
+        <section class="section">
+            <h2>Requisitos Funcionais</h2>
+            <div class="requirements-grid">
+                <div class="requirement-card">
+                    <h3>RF_01: Gerenciamento Centralizado</h3>
+                    <p>Implementar uma plataforma unificada de controle de rede (switches, roteadores, Wi-Fi e links WAN), com alertas e relatórios.</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RF_02: Configuração Automatizada</h3>
+                    <p>Utilização de scripts e templates padronizados para acelerar ajustes de configuração e reduzir falhas humanas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Non-Functional Requirements -->
+        <section class="section">
+            <h2>Requisitos Não-Funcionais</h2>
+            <div class="requirements-grid">
+                <div class="requirement-card">
+                    <h3>RNF_01: Capacidade</h3>
+                    <p>Implementar políticas de QoS (Quality of Service) e segmentação de rede (VLANs) para otimizar o desempenho e priorizar tráfego essencial.</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RNF_02: Disponibilidade</h3>
+                    <p>Utilizar topologia redundante e links de backup automáticos para assegurar disponibilidade mínima de 99,8%.</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RNF_03: Continuidade</h3>
+                    <p>Adotar planos de contingência, com monitoramento ativo e scripts automatizados de restauração de configuração.</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RNF_04: Segurança da Informação</h3>
+                    <p>Implementar firewall de próxima geração (NGFW) e criptografia nas conexões VPN, além de autenticação de múltiplos fatores.</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RNF_05: Relatórios</h3>
+                    <p>Gerar relatórios automáticos mensais e dashboards com indicadores de performance (latência, uptime e throughput).</p>
+                </div>
+                <div class="requirement-card">
+                    <h3>RNF_06: Suporte 24/7</h3>
+                    <p>Disponibilizar canal de atendimento 24/7 para incidentes críticos e plantão remoto para emergências.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technologies -->
+        <section class="section">
+            <h2>Tecnologias Utilizadas</h2>
+            <div class="technologies-grid">
+                <div class="tech-card">
+                    <h3>OpenDaylight</h3>
+                    <p>Usa OpenFlow, NETCONF, BGP-LS, PCEP para configurar switches e roteadores automaticamente.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>Prometheus</h3>
+                    <p>Sistema de monitoramento e coleta de métricas com banco de dados de séries temporais.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>Vector</h3>
+                    <p>Agente de observabilidade e pipeline de dados para coleta, processamento e envio de logs e métricas.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>Grafana</h3>
+                    <p>Plataforma de visualização e análise de dados de monitoramento com dashboards interativos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Roles -->
+        <section class="section">
+            <h2>Equipe Necessária</h2>
+            <div class="roles-list">
+                <div class="role-card">
+                    <h3>👔 Gestor de TI</h3>
+                    <p><strong>Responsabilidades:</strong> Supervisionar a operação do serviço, validar relatórios e garantir cumprimento dos SLAs.</p>
+                    <p><strong>Perfil:</strong> Profissional com perfil de liderança e visão estratégica de infraestrutura. Conhecimento com ITIL, MPLS-BR.</p>
+                </div>
+                <div class="role-card">
+                    <h3>👨‍💻 Analista de TI - Pleno</h3>
+                    <p><strong>Responsabilidades:</strong> Configurar, monitorar e manter dispositivos de rede; Acompanhar métricas de desempenho; Gerar relatórios e configurar alertas.</p>
+                    <p><strong>Perfil:</strong> Técnico ou graduando em Redes de Computadores, com conhecimentos em SDN, protocolos TCP/IP e ferramentas de observabilidade.</p>
+                </div>
+                <div class="role-card">
+                    <h3>🛠️ Suporte Técnico N2/N3</h3>
+                    <p><strong>Responsabilidades:</strong> Atender incidentes críticos 24/7, executar planos de contingência e restabelecer serviços.</p>
+                    <p><strong>Perfil:</strong> Profissional de TI com conhecimento em automação, troubleshooting e segurança de rede.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Metrics -->
+        <section class="section">
+            <h2>Métricas Principais</h2>
+            <div class="metrics-box blue-metrics">
+                <ul>
+                    <li>📊 Disponibilidade da Rede: ≥ 97,9%</li>
+                    <li>⏱️ Latência Média: ≤ 55 ms</li>
+                    <li>📈 Geração de Relatórios: 100% consistência mensal</li>
+                    <li>⚙️ Tempo de Restauração: ≤ 2 horas</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section cta-section">
+            <h2>Interessado neste serviço?</h2>
+            <p>Entre em contato conosco para mais informações e uma avaliação customizada</p>
+            <button class="btn btn-blue btn-large">Solicitar Informações</button>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CatálogoTI. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
